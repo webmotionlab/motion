@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+Added 36 CSS and SVG examples for progress, typography and transitions plus 12 button gestures using Web Animations. All include a static alternative.
+
 Added three CSS transitions with static alternatives.
 
 Added five finite CSS and SVG motion recipes for loading, typography and storytelling.

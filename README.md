@@ -1,6 +1,6 @@
 # WebMotionLab / motion
 
-15 motion recipes for CSS, SVG, Web Animations, Motion, Anime.js and GSAP. [Explore the catalog](https://github.com/webmotionlab/catalog) or browse [the recipe source](recipes.json).
+63 motion recipes for CSS, SVG, Web Animations, Motion, Anime.js and GSAP. [Explore the catalog](https://github.com/webmotionlab/catalog) or browse [the recipe source](recipes.json).
 
 ## Try it locally
 
@@ -27,6 +27,10 @@ ESM with JSON import attributes and TypeScript declarations. The generator runs 
 The optional still flag suppresses decorative motion. The dark flag applies a color inversion for inspection. Test final theme contrast independently. Style rules are inline. No CSS import or global reset is necessary in the host app. Importing the generator includes the complete recipe collection. Copy one document for the smallest payload.
 
 ## Choosing a runtime
+
+Browse [loaders and progress](https://ui.dots.to/#loading), [text and reveals](https://ui.dots.to/#reveals) and [transitions](https://ui.dots.to/#transitions) for 47 CSS and SVG examples. The 16 [button feedback](https://ui.dots.to/#gestures) examples include 13 native Web Animations recipes and three optional engines. Use the engine filter to compare dependencies.
+
+Selected examples by runtime
 
 | ID | Purpose | Runtime |
 | --- | --- | --- |
