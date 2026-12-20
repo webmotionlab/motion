@@ -154,5 +154,44 @@
     "html": "<header><h1>Capri</h1></header>",
     "css": "header{position:relative;isolation:isolate;width:min(85%,256px);height:156px;display:grid;place-items:center}header:before{content:\"\";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 73% 25%,#ffb847 0 11%,transparent 11.5%),linear-gradient(150deg,transparent 55%,#086472 55%),linear-gradient(32deg,#153f54 45%,#88cccd 45%);animation:shutter .9s cubic-bezier(.15,.7,.25,1)}h1{font:italic 700 45px Georgia;letter-spacing:-2px;background:#fff7dd;color:#164964;padding:0 16px}@keyframes shutter{from{clip-path:inset(0 50%)}to{clip-path:inset(0)}}",
     "js": ""
+  },
+  {
+    "id": "wipe",
+    "title": "Curtain wipe",
+    "category": "Motion",
+    "intent": "Transitions",
+    "color": "#191623",
+    "description": "Reveal an incoming panel after a content change. The final state is readable immediately with reduced motion.",
+    "timing": "On mount · 900 ms ease-out · settles at rest",
+    "engine": "",
+    "html": "<div>Open</div>",
+    "css": "div{color:#ccff53;font:800 min(17vw,63px)/1.2 system-ui;letter-spacing:-.07em;padding:8px 18px;border:2px solid currentColor;border-radius:10px;animation:enter 900ms ease-out}@keyframes enter{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}",
+    "js": ""
+  },
+  {
+    "id": "focus",
+    "title": "Focus in",
+    "category": "Motion",
+    "intent": "Transitions",
+    "color": "#fee6eb",
+    "description": "Reveal an incoming panel after a content change. The final state is readable immediately with reduced motion.",
+    "timing": "On mount · 900 ms ease-out · settles at rest",
+    "engine": "",
+    "html": "<div>Focus</div>",
+    "css": "div{color:#842543;font:800 min(17vw,63px)/1.2 system-ui;letter-spacing:-.07em;padding:8px 18px;border:2px solid currentColor;border-radius:10px;animation:enter 900ms ease-out}@keyframes enter{from{opacity:0;filter:blur(10px)}}",
+    "js": ""
+  },
+  {
+    "id": "rise",
+    "title": "Panel entrance",
+    "category": "Motion",
+    "intent": "Transitions",
+    "color": "#cadcf9",
+    "description": "Reveal an incoming panel after a content change. The final state is readable immediately with reduced motion.",
+    "timing": "On mount · 900 ms ease-out · settles at rest",
+    "engine": "",
+    "html": "<div>Arrive</div>",
+    "css": "div{color:#173477;font:800 min(17vw,63px)/1.2 system-ui;letter-spacing:-.07em;padding:8px 18px;border:2px solid currentColor;border-radius:10px;animation:enter 900ms ease-out}@keyframes enter{from{opacity:0;transform:translateY(25px)}}",
+    "js": ""
   }
 ]

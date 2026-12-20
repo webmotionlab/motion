@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+Added three CSS transitions with static alternatives.
+
 Added five finite CSS and SVG motion recipes for loading, typography and storytelling.
 
 ## 0.1.0 · source preview
