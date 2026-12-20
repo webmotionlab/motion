@@ -1,0 +1,93 @@
+[
+  {
+    "id": "orbit",
+    "title": "Orbital loader",
+    "category": "Motion",
+    "intent": "Loading",
+    "color": "#ece9ff",
+    "description": "A finite three-ring loading cue. Keep a separate status message while work is pending.",
+    "timing": "On mount · 2.4 s × 2 · linear · reverses the middle ring",
+    "engine": "",
+    "html": "<div class=\"orbit\" role=\"status\" aria-label=\"Loading\"><i></i><i></i><i></i></div>",
+    "css": ".orbit{width:128px;aspect-ratio:1;position:relative;display:grid;place-items:center}\n.orbit:before{content:\"\";width:21%;height:21%;border-radius:50%;background:#6744ee;box-shadow:0 4px 14px #6240ec50}\ni{border:2px solid #8161ff60;position:absolute;inset:0;border-radius:50%;animation:spin 2.4s linear 2}\ni:after{content:\"\";position:absolute;top:50%;left:0;transform:translate(-50%,-50%);width:15px;height:15px;border-radius:50%;background:#5936dc}\ni:nth-child(2){inset:14%;rotate:130deg;animation-direction:reverse}\ni:nth-child(3){inset:28%;rotate:295deg}\ni:nth-child(2):after{background:#8361fa}\n@keyframes spin{to{transform:rotate(1turn)}}",
+    "js": ""
+  },
+  {
+    "id": "type",
+    "title": "Type reveal",
+    "category": "Motion",
+    "intent": "Typography",
+    "color": "#fae2f2",
+    "description": "Introduce a short heading. Keep the phrase intact for assistive technology.",
+    "timing": "On mount · staggered 560 ms cubic-bezier · rests at full opacity",
+    "engine": "",
+    "html": "<h1 aria-label=\"Flourish\"><span aria-hidden=\"true\" style=\"--i:0\">F</span><span aria-hidden=\"true\" style=\"--i:1\">l</span><span aria-hidden=\"true\" style=\"--i:2\">o</span><span aria-hidden=\"true\" style=\"--i:3\">u</span><span aria-hidden=\"true\" style=\"--i:4\">r</span><span aria-hidden=\"true\" style=\"--i:5\">i</span><span aria-hidden=\"true\" style=\"--i:6\">s</span><span aria-hidden=\"true\" style=\"--i:7\">h</span></h1>",
+    "css": "h1{font:italic 600 clamp(38px,18vw,74px) Georgia,serif;color:#93255e;margin:0;letter-spacing:-.08em}\nspan{display:inline-block;animation:rise .56s cubic-bezier(.2,.8,.2,1) calc(var(--i)*65ms) backwards}\n@keyframes rise{from{opacity:0;transform:translateY(30%) rotate(9deg)}}",
+    "js": ""
+  },
+  {
+    "id": "bounce",
+    "title": "Spring press",
+    "category": "Motion",
+    "intent": "Feedback",
+    "color": "#f8ce59",
+    "description": "Replay brief tactile feedback on a control. Use with a real action in production.",
+    "timing": "Activate · 480 ms ease-out · stops on repeat, page exit or reduced motion",
+    "engine": "",
+    "html": "<button>Push me</button>",
+    "css": "button{background:#171822;color:white;font-weight:650;font-size:20px;border:0;border-radius:40px;padding:20px 30px}",
+    "js": "const target=document.querySelector('button')\nconst preference=matchMedia('(prefers-reduced-motion: reduce)')\nlet effect\nfunction stop(){\n effect?.cancel()\n target.removeAttribute('style')\n}\nfunction play(){\n return target.animate([{transform:'scale(1)'},{transform:'scale(.82)'},{transform:'scale(1.09)'},{transform:'scale(1)'}],{duration:480,easing:'ease-out'})\n}\ntarget.onclick=()=>{\n stop()\n if(!preference.matches) effect=play()\n}\npreference.onchange=stop\nwindow.addEventListener('pagehide',stop)"
+  },
+  {
+    "id": "lift",
+    "title": "Motion lift",
+    "category": "Motion",
+    "intent": "Feedback",
+    "color": "#b6ddff",
+    "description": "Replay brief tactile feedback on a control. Use with a real action in production.",
+    "timing": "Activate · 480 ms ease-out · stops on repeat, page exit or reduced motion",
+    "engine": "motion",
+    "html": "<button>↗  Lift</button>",
+    "css": "button{background:#171822;color:white;font-weight:650;font-size:20px;border:0;border-radius:40px;padding:20px 30px}",
+    "js": "import { animate } from \"motion\"\nconst target=document.querySelector('button')\nconst preference=matchMedia('(prefers-reduced-motion: reduce)')\nlet effect\nfunction stop(){\n effect?.stop()\n target.removeAttribute('style')\n}\nfunction play(){\n return animate(target,{y:[0,-24,0]},{duration:.48,ease:\"easeOut\"})\n}\ntarget.onclick=()=>{\n stop()\n if(!preference.matches) effect=play()\n}\npreference.onchange=stop\nwindow.addEventListener('pagehide',stop)"
+  },
+  {
+    "id": "pulse",
+    "title": "Anime pulse",
+    "category": "Motion",
+    "intent": "Feedback",
+    "color": "#f2dfff",
+    "description": "Replay brief tactile feedback on a control. Use with a real action in production.",
+    "timing": "Activate · 480 ms ease-out · stops on repeat, page exit or reduced motion",
+    "engine": "animejs",
+    "html": "<button>✳ Pulse</button>",
+    "css": "button{background:#171822;color:white;font-weight:650;font-size:20px;border:0;border-radius:40px;padding:20px 30px}",
+    "js": "import { animate } from \"animejs\"\nconst target=document.querySelector('button')\nconst preference=matchMedia('(prefers-reduced-motion: reduce)')\nlet effect\nfunction stop(){\n effect?.cancel()\n target.removeAttribute('style')\n}\nfunction play(){\n return animate(target,{scale:[1,1.22,1],duration:480,ease:'outQuad'})\n}\ntarget.onclick=()=>{\n stop()\n if(!preference.matches) effect=play()\n}\npreference.onchange=stop\nwindow.addEventListener('pagehide',stop)"
+  },
+  {
+    "id": "swing",
+    "title": "Timeline tilt",
+    "category": "Motion",
+    "intent": "Feedback",
+    "color": "#c1efc6",
+    "description": "Replay brief tactile feedback on a control. Use with a real action in production.",
+    "timing": "Activate · 480 ms ease-out · stops on repeat, page exit or reduced motion",
+    "engine": "gsap",
+    "html": "<button>✦ Tilt</button>",
+    "css": "button{background:#171822;color:white;font-weight:650;font-size:20px;border:0;border-radius:40px;padding:20px 30px}",
+    "js": "import { gsap } from \"gsap\"\nconst target=document.querySelector('button')\nconst preference=matchMedia('(prefers-reduced-motion: reduce)')\nlet effect\nfunction stop(){\n effect?.revert()\n target.removeAttribute('style')\n}\nfunction play(){\n return gsap.timeline().to(target,{rotation:-12,duration:.16,ease:\"power2.out\"}).to(target,{rotation:0,duration:.32,ease:\"power2.out\"})\n}\ntarget.onclick=()=>{\n stop()\n if(!preference.matches) effect=play()\n}\npreference.onchange=stop\nwindow.addEventListener('pagehide',stop)"
+  },
+  {
+    "timing": "On mount · 1.6 s ease-in-out · finishes at destination",
+    "engine": "",
+    "js": "",
+    "id": "trace",
+    "title": "Route trace",
+    "category": "Motion",
+    "intent": "Storytelling",
+    "color": "#162821",
+    "description": "Trace the path between stations on a route summary. The full route stays visible when motion is disabled. Change the SVG path and update its label together.",
+    "html": "<svg width=\"86%\" style=\"max-width:290px\" viewBox=\"0 0 280 140\" role=\"img\" aria-label=\"Harbour via Commons to Park\"><g fill=\"none\" stroke=\"#90ffbd\" stroke-width=\"4\"><path pathLength=\"1\" d=\"M22 98 H90 Q110 98 110 78 V60 Q110 40 130 40 H255\"/><circle cx=\"22\" cy=\"98\" r=\"7\"/><circle cx=\"150\" cy=\"40\" r=\"7\"/><circle cx=\"255\" cy=\"40\" r=\"7\"/></g><g fill=\"white\" font-size=\"13\"><text x=\"12\" y=\"126\">Harbour</text><text x=\"120\" y=\"23\">Commons</text><text x=\"228\" y=\"68\">Park</text></g></svg>",
+    "css": "path{stroke-dasharray:1;animation:draw 1.6s ease-in-out}circle{fill:#162821}@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}"
+  }
+]
