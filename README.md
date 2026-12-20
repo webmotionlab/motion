@@ -1,6 +1,6 @@
 # WebMotionLab / motion
 
-Seven motion recipes for CSS, SVG, Web Animations, Motion, Anime.js and GSAP. [Explore the catalog](https://github.com/webmotionlab/catalog) or browse [the recipe source](recipes.json).
+12 motion recipes for CSS, SVG, Web Animations, Motion, Anime.js and GSAP. [Explore the catalog](https://github.com/webmotionlab/catalog) or browse [the recipe source](recipes.json).
 
 ## Try it locally
 
@@ -33,6 +33,11 @@ The optional still flag suppresses decorative motion. The dark flag applies a co
 | orbit | Finite loading cue alongside status text | CSS |
 | type | Staggered headline | CSS |
 | trace | Route drawing | SVG and CSS |
+| dots | Typing indication | CSS |
+| scan | Document import | CSS |
+| progress | Determinate upload progress | CSS |
+| underline | Headline emphasis | SVG and CSS |
+| postcard | Destination reveal | CSS |
 | bounce | Tap confirmation | Element.animate |
 | lift | Vertical emphasis | motion 12.43.0 |
 | pulse | Scale emphasis | animejs 4.5.0 |
