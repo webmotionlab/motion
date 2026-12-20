@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+Added realistic content to the side sheet and dropdown entrances, preserving static alternatives.
+
 Added 36 CSS and SVG examples for progress, typography and transitions plus 12 button gestures using Web Animations. All include a static alternative.
 
 Added three CSS transitions with static alternatives.

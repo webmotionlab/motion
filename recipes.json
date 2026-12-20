@@ -671,8 +671,8 @@
     "description": "Bring an inbox panel in from the right while keeping the main view in place.",
     "timing": "On mount · 700 ms ease-in-out · static alternative included",
     "engine": "",
-    "html": "<main><div>Inbox</div></main>",
-    "css": "main {\n  display: grid;\n  place-items: center;\n  gap: 14px;\n  width: min(90%, 400px);\n  font: 600 16px system-ui;\n  color: #162337;\n}\ndiv {\n  font: 800 clamp(21px, 9vw, 50px)/1.15 system-ui;\n  letter-spacing: -0.05em;\n  animation: play 700ms ease-in-out 1 both;\n  background: white;\n  border-radius: 9px;\n  padding: 24px;\n  border-left: 5px solid #643acc;\n}\n@keyframes play {\n  from {\n    transform: translateX(42%);\n    opacity: 0;\n  }\n}",
+    "html": "<main><div><small>Inbox · 2 unread</small><h2>Review requests</h2><p><b>Ida Chen</b>Cover art for issue 6</p><p><b>Sam Park</b>Final proof ready</p></div></main>",
+    "css": "main{width:min(94%,480px);display:flex;justify-content:end;overflow:hidden;background:#d9def4;border-radius:12px;color:#172139}div{background:white;border-left:4px solid #6551cc;padding:22px;width:min(90%,325px);font:15px/1.5 system-ui;animation:play 700ms ease-in-out both}h2{margin:5px 0 16px;font-size:22px}p{margin:0;border-top:1px solid #c2c8d6;padding:12px 0}b{display:block}small{font-weight:650}@keyframes play{from{transform:translateX(100%)}}",
     "js": ""
   },
   {
@@ -684,8 +684,8 @@
     "description": "Unfold a sorting control from its top edge. Keep focus on the active control.",
     "timing": "On mount · 700 ms ease-in-out · static alternative included",
     "engine": "",
-    "html": "<main><div>Sort by date ▾</div></main>",
-    "css": "main {\n  display: grid;\n  place-items: center;\n  gap: 14px;\n  width: min(90%, 400px);\n  font: 600 16px system-ui;\n  color: #162337;\n}\ndiv {\n  font: 800 clamp(21px, 9vw, 50px)/1.15 system-ui;\n  letter-spacing: -0.05em;\n  animation: play 700ms ease-in-out 1 both;\n  background: white;\n  border-radius: 9px;\n  padding: 24px;\n  transform-origin: top;\n  font-size: 18px;\n}\n@keyframes play {\n  from {\n    transform: scaleY(0.35);\n    opacity: 0;\n  }\n}",
+    "html": "<main><strong>Sort by date ▾</strong><div><b>✓ Newest first</b><span>Oldest first</span><span>Recently edited</span></div></main>",
+    "css": "main{display:grid;width:min(90%,258px);gap:7px;color:#142238;font:15px/1.4 system-ui}strong,div{background:white;border-radius:10px;border:1px solid #a8b1c8}strong{padding:13px 18px}div{display:grid;padding:6px;box-shadow:0 14px 34px #34234b25;transform-origin:top;animation:play 700ms ease-in-out both}span,b{padding:10px 13px}b{background:#eae5ff;border-radius:6px}@keyframes play{from{transform:translateY(-10px) scale(.93);opacity:0}60%{opacity:1}}",
     "js": ""
   },
   {
